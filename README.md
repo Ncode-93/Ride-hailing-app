@@ -159,12 +159,6 @@ The app uses multiple strategies for reliable background location tracking:
 2. Background the app
 3. Check logs for background location updates
 
-## Demo Accounts
-
-OneSignal credentials provided in requirements:
-- Email: mandeep.singh@techinject.in
-- Password: c5a@/?$y/kHZF8L
-
 ## Troubleshooting
 
 ### Common Issues
