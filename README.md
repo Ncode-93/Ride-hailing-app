@@ -188,6 +188,8 @@ Enable debug logging by setting `kDebugMode` to true in the code.
 - Real-time chat
 - Multi-language support
 
-## License
-
-This project is for educational purposes. Please ensure you have proper licenses for all third-party services used.
+## LEGAL CAUTION
+⚠️ Note: This repository is shared strictly for evaluation as part of 
+the interview process. All rights reserved by the author. 
+Any commercial use or redistribution without explicit permission 
+will be considered unauthorized use of intellectual property.
